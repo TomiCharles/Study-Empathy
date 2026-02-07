@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+nav {
+  width: 100%;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+.container {
+  width: 80%;
+  height: 100%;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nodepay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  list-style-type: none;
+}
+a {
+  color: black;
+  text-decoration: none;
+}
+.div {
+  width: 100%;
+  height: 100%;
+  display: flex;
+}
+.img {
+  width: 500px;
+  height: 550px;
+  position: absolute;
+  right: 0;
+  border-radius: 250px;
+}
+.h1 {
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+  font-weight: 100px;
+  font-size: 30px;
+  margin: 10px;
+  padding: 50px;
+  margin-top: 200px;
+}
+.spanner {
+  color: navy;
+  font-weight: 900;
+  font-size: 45px;
+}
+.images {
+  width: 30px;
+  height: auto;
+  margin-bottom: 153px;
+}
+.p {
+  position: absolute;
+  left: 0;
+  bottom: 205px;
+  margin-left: 30px;
+}
+.btn {
+  background-color: red;
+  border-radius: 0%;
+  padding: 13px 40px;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  margin-bottom: 150px;
+  margin-left: 30px;
+  border: none;
+}
